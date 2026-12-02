@@ -10,3 +10,4 @@ if __name__ == "__main__":
     print("Python project is running!")
     print("Addition:", add_numbers(10, 20))
     print("Subtraction:", subtract_numbers(20, 10))
+# Testing automatic GitHub Actions
